@@ -1,0 +1,85 @@
+.html-tool {
+  background: var(--secondary-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.html-tool .controls {
+  margin-bottom: 1.5rem;
+}
+
+.format-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.format-buttons button {
+  flex: 1;
+  max-width: 200px;
+}
+
+.format-buttons button.active {
+  background: var(--accent);
+}
+
+.input-output-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.input-group textarea {
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input-group textarea.has-error {
+  border-color: var(--error);
+}
+
+.error-message {
+  padding: 1rem;
+  background: var(--error-bg);
+  color: var(--error);
+  border: 1px solid var(--error);
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  white-space: pre-wrap;
+}
+
+.copy-button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .input-output-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .format-buttons {
+    flex-direction: column;
+  }
+  
+  .format-buttons button {
+    max-width: 100%;
+  }
+}
