@@ -1,0 +1,179 @@
+.utils-nav {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.utils-nav button {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.75rem;
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.utils-nav button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.util-content {
+  background: var(--secondary-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.entity-tool .controls {
+  margin-bottom: 1rem;
+}
+
+.json-tool .json-output {
+  background: var(--primary-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  max-height: 500px;
+  overflow: auto;
+}
+
+.json-tree {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.tree-node {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+}
+
+.tree-node button {
+  background: none;
+  border: none;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.stats {
+  font-size: 0.8em;
+  color: var(--text-muted);
+  margin-left: 0.5rem;
+}
+
+.eval-tool {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.output-panel pre {
+  background: var(--primary-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  min-height: 200px;
+  max-height: 400px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+.uuid-tool .controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.version-select {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.count-input {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.count-input input {
+  width: 60px;
+  padding: 0.5rem;
+}
+
+.uuid-list {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.uuid-item {
+  background: var(--primary-bg);
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  text-align: left;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+}
+
+.uuid-item:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.input-output-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label,
+.input-group .field-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.error-message {
+  color: var(--error);
+  background: var(--error-bg);
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .input-output-grid,
+  .eval-tool {
+    grid-template-columns: 1fr;
+  }
+
+  .utils-nav {
+    flex-direction: column;
+  }
+
+  .utils-nav button {
+    width: 100%;
+  }
+}
